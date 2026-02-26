@@ -1,19 +1,63 @@
-# Getting Started
-Install the dependencies and run the project
-```
+# TravelJournal (Data-Driven React)
+
+A small React app (Vite) that displays travel journal entries from a local data file. Built as a learning project to practice component-based design and data-driven rendering.
+
+**Status:** Finished demo app — runs locally with Vite
+
+**Tech stack:** React, Vite, JavaScript, HTML, CSS
+
+**Key files:**
+
+- `App.jsx`: App root and main layout
+- `index.jsx`: React entry point
+- `index.html`, `index.css`: HTML and global styles
+- `data.js`: sample travel entries (data-driven UI)
+- `components/Entry.jsx`: Entry card component
+- `components/Header.jsx`: App header
+
+## Getting started
+
+1. Install dependencies
+
+```bash
 npm install
-npm start
 ```
 
-Head over to https://vitejs.dev/ to learn more about configuring vite
-## About Scrimba
+2. Start dev server
 
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could take a deep-dive with one of our advanced courses 🚀
+```bash
+npm run dev
+```
 
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
+3. Open the app in your browser at the address shown by Vite (usually `http://localhost:5173`).
 
-Happy Coding!
+## Usage
+
+- The app reads entries from `data.js` and renders them using the `Entry` component.
+- To add or edit entries, update `data.js` and save — Vite will hot-reload the page.
+
+## Project structure
+
+```
+.
+├─ App.jsx
+├─ index.jsx
+├─ index.html
+├─ index.css
+├─ data.js
+├─ package.json
+├─ components/
+│  ├─ Entry.jsx
+│  └─ Header.jsx
+└─ images/
+```
+
+## Contributing
+
+- Open an issue or submit a PR for improvements.
+
+## License
+
+- This project is for learning purposes. Add a license if you want to share it publicly.
+
+If you'd like, I can also add a small screenshots section or update `package.json` scripts.
